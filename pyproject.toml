@@ -31,7 +31,7 @@ dependencies = [
     "tiktoken>=0.12.0",
     "torch>=2.5.1",
     "tqdm>=4.67.1",
-    "transformers>=4.57.1",
+    "transformers*",
     "urlextract>=1.9.0",
     "zstandard>=0.25.0",
 ]
